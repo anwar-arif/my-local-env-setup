@@ -1,0 +1,13 @@
+{
+    "files.autoSave": "afterDelay",
+    "editor.fontSize": 14,
+    "[cpp]": {
+        "editor.defaultFormatter": "ms-vscode.cpptools"
+    },
+    "cmake.showOptionsMovedNotification": false,
+    "workbench.colorTheme": "JetBrains Darcula Theme",
+    "workbench.settings.applyToAllProfiles": [
+    
+
+    ]
+}
